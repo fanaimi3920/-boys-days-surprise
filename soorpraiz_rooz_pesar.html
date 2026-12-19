@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b49">
+<title>سورپرایز روز پسر | از طرف خانم نعیمی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--navy:#071b49;--blue:#1559c9;--cyan:#51d9ed;--gold:#ffd36b;--white:#f8fbff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Vazirmatn,Tahoma,sans-serif;color:var(--white);background:radial-gradient(ellipse at 50% 20%,#174b9b 0%,#0b2b68 38%,#061536 78%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:39px 39px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.08}}
+.scene{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:30px 16px;isolation:isolate}
+.glow{position:absolute;width:320px;height:320px;border-radius:50%;background:#21bde9;filter:blur(110px);opacity:.2;top:10%;left:10%;pointer-events:none}
+.card{position:relative;width:min(100%,570px);padding:30px 25px 24px;text-align:center;border:1px solid #ffffff35;border-radius:30px;background:linear-gradient(145deg,#ffffff19,#ffffff08);box-shadow:0 25px 80px #020b25a8,inset 0 1px #ffffff30;backdrop-filter:blur(16px);z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#ffe4a3;background:#ffffff12;border:1px solid #ffe4a34d;border-radius:50px;padding:7px 15px;font-size:12px;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(23px,5vw,34px);line-height:1.65;margin:15px 0 7px;font-weight:900;text-shadow:0 4px 20px #0005}
+.subtitle{font-size:14px;color:#dceaff;line-height:2;margin:0 auto 20px}
+.envelope-wrap{height:190px;display:grid;place-items:center;position:relative;margin:0 auto 8px;perspective:800px}
+.envelope{position:relative;width:205px;height:135px;filter:drop-shadow(0 18px 17px #020a2d88);animation:float 3s ease-in-out infinite}
+.env-back{position:absolute;inset:0;border-radius:12px;background:linear-gradient(135deg,#ffe6a2,#e9a932);overflow:hidden}
+.env-back:after{content:"";position:absolute;inset:9px;border:1px solid #fff9;border-radius:8px}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#f9c95f,#d88a19);clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);border-radius:12px}
+.env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#fff0bd,#e7a52d);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s cubic-bezier(.2,.8,.2,1);z-index:3}
+.seal{position:absolute;z-index:4;left:50%;top:57%;transform:translate(-50%,-50%);width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff0bd,#d68c1c);color:#15366e;font-size:21px;box-shadow:0 4px 12px #73470a88;border:2px solid #fff6}
+.envelope.open .env-flap{transform:rotateX(180deg)}
+.envelope.open{animation:pop .7s ease}
+@keyframes float{50%{transform:translateY(-9px) rotate(-1deg)}}
+@keyframes pop{50%{transform:scale(1.09)}}
+form{display:flex;gap:10px;flex-direction:column;max-width:360px;margin:0 auto}
+input{width:100%;border:1px solid #ffffff55;background:#071b4977;color:#fff;border-radius:15px;padding:15px 17px;font:600 16px Vazirmatn,Tahoma;text-align:center;outline:none;transition:.2s}
+input::placeholder{color:#c3d5f0}input:focus{border-color:var(--gold);box-shadow:0 0 0 4px #ffd36b20}
+button{border:0;cursor:pointer;font:800 15px Vazirmatn,Tahoma;border-radius:15px;padding:14px 18px;color:#142c59;background:linear-gradient(110deg,#ffe59a,#ffc34f 55%,#f3a92c);box-shadow:0 8px 22px #e6a32e38;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.06)}button:active{transform:scale(.98)}
+.teacher{margin:23px 0 0;color:#dce8fa;font-size:12px;line-height:2}
+.decor{position:absolute;z-index:1;pointer-events:none;animation:drift 6s ease-in-out infinite}
+.d1{top:12%;right:8%;font-size:37px}.d2{top:19%;left:8%;font-size:30px;animation-delay:-2s}.d3{bottom:15%;right:11%;font-size:27px;animation-delay:-3s}.d4{bottom:12%;left:10%;font-size:38px;animation-delay:-1s}.d5{top:47%;right:3%;font-size:19px}.d6{top:55%;left:4%;font-size:22px}
+@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+.hidden{display:none!important}
+.message-card{padding:27px 24px 24px}
+.gift-icon{font-size:49px;display:block;filter:drop-shadow(0 8px 15px #0005);animation:bounce 1.5s ease-in-out infinite}
+@keyframes bounce{50%{transform:translateY(-7px) rotate(4deg)}}
+.student-name{color:#ffe09a;font-size:clamp(24px,6vw,35px);font-weight:900;margin:8px 0 0;text-shadow:0 0 22px #ffcf6a55}
+.message{font-size:14px;line-height:2.25;color:#eff6ff;text-align:justify;margin:16px 0 0}
+.message p{margin:0 0 11px;opacity:0;transform:translateY(12px);animation:reveal .7s forwards}
+.message p:nth-child(1){animation-delay:.2s}.message p:nth-child(2){animation-delay:.7s}.message p:nth-child(3){animation-delay:1.2s}.message p:nth-child(4){animation-delay:1.7s}.message p:nth-child(5){animation-delay:2.2s}
+@keyframes reveal{to{opacity:1;transform:none}}
+.final{font-weight:900;color:#ffe09a;text-align:center!important;font-size:15px}
+.signature{color:#cce6ff;text-align:center!important;font-size:13px}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.secondary{background:#ffffff16;color:#fff;border:1px solid #ffffff44;box-shadow:none}
+.music-note{font-size:11px;color:#c7dcf8;margin-top:12px}
+.confetti{position:fixed;top:-15px;width:8px;height:13px;z-index:9;pointer-events:none;animation:fall linear forwards;border-radius:2px}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(780deg);opacity:.9}}
+@media(min-width:700px){.card{padding:34px 42px 28px}.message{font-size:15px}.decor{font-size:35px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="scene">
+ <div class="glow"></div>
+ <span class="decor d1">🎈</span><span class="decor d2">✨</span><span class="decor d3">🎁</span><span class="decor d4">🎈</span><span class="decor d5">✦</span><span class="decor d6">⭐</span>
+ <section class="card" id="welcome">
+  <div class="eyebrow">✨ یک هدیه‌ی مخصوص تو ✨</div>
+  <h1>یه سورپرایز قشنگ برای پسرهای دوست‌داشتنی!</h1>
+  <p class="subtitle">برای دیدن پیام اختصاصی خودت، اسمت رو وارد کن.</p>
+  <div class="envelope-wrap" aria-hidden="true">
+   <div class="envelope" id="envelope"><div class="env-back"></div><div class="env-front"></div><div class="env-flap"></div><div class="seal">★</div></div>
+  </div>
+  <form id="nameForm">
+   <input id="studentName" type="text" maxlength="30" autocomplete="given-name" placeholder="اسم قشنگت رو اینجا بنویس..." aria-label="نام دانش‌آموز" required>
+   <button type="submit">🎁 باز کردن هدیه من</button>
+  </form>
+  <p class="teacher">با عشق و لبخند، از طرف آموزگار شما،<br><strong>سرکار خانم نعیمی</strong></p>
+ </section>
+
+ <section class="card message-card hidden" id="greeting" aria-live="polite">
+  <span class="gift-icon">🎉🎁</span>
+  <div class="eyebrow">این پیام فقط برای توئه!</div>
+  <div class="student-name" id="personalName"></div>
+  <div class="message">
+   <p><strong>روزت مبارک، پسر قهرمان! 💙</strong></p>
+   <p>تو فقط یک پسر کوچولوی دوست‌داشتنی نیستی؛ تو یک دنیای بزرگ از استعداد، امید، خلاقیت و آرزوهای قشنگی!</p>
+   <p>امیدوارم همیشه دلت پر از شادی، قدم‌هایت محکم، لبخندت ماندگار و مسیر زندگی‌ات پر از موفقیت‌های بزرگ باشد.</p>
+   <p>یادت نرود که دنیا به پسرهایی مثل تو نیاز دارد؛ پسرهایی مهربان، باهوش، پرتلاش و امیدوار!</p>
+   <p>به خودت ایمان داشته باش و برای رسیدن به رؤیاهای قشنگت تلاش کن.</p>
+   <p class="final">روزت مبارک، پسر ارزشمند و دوست‌داشتنی! 🌟</p>
+   <p class="signature">با آرزوی بهترین‌ها برای تو<br>آموزگارت، سرکار خانم نعیمی 💙</p>
+  </div>
+  <div class="actions">
+   <button class="secondary" id="backBtn">↩️ بازگشت</button>
+   <button id="musicBtn" class="secondary" type="button">🔊 موسیقی: روشن</button>
+  </div>
+  <div class="music-note">🎵 موسیقی شاد همراه سورپرایز تو</div>
+  <audio id="backgroundMusic" preload="auto" loop>
+   <source src="آهنگ%20شاد%20بی%20کلام%20-%20جناب%20موزیک%20-%2020.mp3" type="audio/mpeg">
+  </audio>
+ </section>
+</main>
+<script>
+const form=document.getElementById('nameForm'), input=document.getElementById('studentName');
+const welcome=document.getElementById('welcome'), greeting=document.getElementById('greeting');
+const envelope=document.getElementById('envelope'), personalName=document.getElementById('personalName');
+const music=document.getElementById('backgroundMusic');
+function startMusic(){
+ if(!music)return;
+ music.volume=0.9;
+ music.play().catch(()=>{});
+}
+function stopMusic(){if(music)music.pause();}
+function confetti(count=85){
+ const colors=['#ffd36b','#52d9ed','#ffffff','#ff83b5','#7aa8ff'];
+ for(let i=0;i<count;i++){const el=document.createElement('i');el.className='confetti';el.style.left=Math.random()*100+'vw';el.style.background=colors[i%colors.length];el.style.setProperty('--drift',(Math.random()*180-90)+'px');el.style.animationDuration=(3+Math.random()*3)+'s';el.style.animationDelay=(Math.random()*.7)+'s';el.style.width=(5+Math.random()*6)+'px';el.style.height=(8+Math.random()*9)+'px';document.body.appendChild(el);setTimeout(()=>el.remove(),7000)}
+}
+form.addEventListener('submit',e=>{
+ e.preventDefault();const name=input.value.trim();if(!name){input.focus();return}
+ personalName.textContent=name+' عزیز!';
+ envelope.classList.add('open');confetti(105);
+ setTimeout(()=>{welcome.classList.add('hidden');greeting.classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});musicOn=true;startMusic();document.getElementById('musicBtn').textContent='🔊 موسیقی: روشن';confetti(65)},450);
+});
+document.getElementById('backBtn').addEventListener('click',()=>{
+ stopMusic();greeting.classList.add('hidden');welcome.classList.remove('hidden');envelope.classList.remove('open');input.value='';input.focus();window.scrollTo({top:0,behavior:'smooth'});
+});
+document.getElementById('musicBtn').addEventListener('click',()=>{
+ if(music && !music.paused){stopMusic();document.getElementById('musicBtn').textContent='🔇 موسیقی: خاموش'}
+ else{startMusic();document.getElementById('musicBtn').textContent='🔊 موسیقی: روشن'}
+});
+</script>
+</body>
+</html>
